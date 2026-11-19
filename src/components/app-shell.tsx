@@ -50,9 +50,9 @@ export function AppShell({ children }: { children: ReactNode }) {
   return (
     <TooltipProvider>
       <AutopilotRuntime />
-      <SettingsDialog open={deskOpen} onOpenChange={setDeskOpen} />
+      {!shopMode ? <SettingsDialog open={deskOpen} onOpenChange={setDeskOpen} /> : null}
       {shopMode ? (
-        <StorefrontFrame onSettings={() => setDeskOpen(true)}>{children}</StorefrontFrame>
+        <StorefrontFrame>{children}</StorefrontFrame>
       ) : (
         <OperatorFrame path={path} onSettings={() => setDeskOpen(true)}>
           {children}
@@ -194,13 +194,7 @@ function NavLink({
   );
 }
 
-function StorefrontFrame({
-  children,
-  onSettings,
-}: {
-  children: ReactNode;
-  onSettings: () => void;
-}) {
+function StorefrontFrame({ children }: { children: ReactNode }) {
   const shopName = useNightshift((s) => s.settings.shopName);
   const operatorName = useNightshift((s) => s.settings.operatorName);
 
@@ -218,9 +212,6 @@ function StorefrontFrame({
           <div className="flex items-center gap-2">
             <Button variant="ghost" size="sm" asChild>
               <Link to="/">Floor</Link>
-            </Button>
-            <Button variant="outline" size="icon-sm" onClick={onSettings} aria-label="Desk settings">
-              <Settings className="size-4" />
             </Button>
           </div>
         </div>
