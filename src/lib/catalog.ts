@@ -1869,6 +1869,66 @@ export const SEED_PRODUCTS: Product[] = [
       },
     ],
   },
+  // Creator Viral Pack (Kristi, approved Dec 1, 2026): 25 copy-paste Grok
+  // prompts for young TikTok/Instagram creators trying to grow — hooks,
+  // series formats, captions, quick video ideas, and repurposing. $29,
+  // same as the three trade packs. Deliberately outside the generated
+  // singles region so scripts/generate-grok-singles.py never touches it.
+  {
+    id: "seed_creator_viral_pack",
+    slug: "creator-viral-pack",
+    title: "Creator Viral Pack: 25 Prompts for TikTok & Reels",
+    tagline: "Hooks, captions, and video ideas that stop the scroll — paste a prompt into Grok, fill in your niche, film it today.",
+    niche: "Content creators",
+    type: "prompt-pack",
+    priceUsd: GROK_FULL_PACK_PRICE_USD,
+    audience: "Young TikTok and Instagram creators trying to grow — no business jargon, no blank page, just prompts that turn your niche into hooks, captions, and videos people actually watch.",
+    listed: true,
+    source: "seed",
+    createdAt: t0 + 201,
+    tags: ["creators", "tiktok", "reels", "prompts", "viral", "hooks", "captions"],
+    gumroadDescription:
+      "25 copy-paste Grok prompts for TikTok and Instagram creators: hooks that stop the scroll, series formats that build followers, captions that get comments, video ideas you can film in 10 minutes, and prompts that turn one video into a week of content. Built for creators trying to grow — fill in your niche and film it today.",
+    salesPage:
+      "Posting every day and getting nothing back is the worst part of creating. This pack gives you 25 prompts you paste into Grok: hooks built on what is actually working right now — POV setups, curiosity gaps, \"Did you know you could just…\", \"This is your sign to…\" — plus series formats that give people a reason to follow, captions that get comments instead of just likes, and video ideas you can film with just your phone in 10 minutes. Fill in your niche, pick the best 3 results, film them today. No business jargon, no blank page, no stolen captions — your voice, your life, your niche.",
+    tweets: [
+      "Posting every day and hearing crickets? The hook is doing the heavy lifting — 25 prompts that write hooks for your niche, not someone else's.",
+      "One video should be a week of content. This pack turns it into 7 posts — hooks, replies, behind the scenes, and the part 2 teaser.",
+      "Your caption is not a diary entry. It is the question that makes someone comment instead of scrolling past.",
+    ],
+    emails: [
+      {
+        subject: "The hook is the whole video",
+        body: "Nobody watches a video they never start. Run one hook prompt from the Creator Viral Pack, pick the best 3 results, and film them today. The first 2 seconds decide everything — write them on purpose.",
+      },
+      {
+        subject: "A series gives people a reason to follow",
+        body: "One good video gets a like. A series gets a follow — because people come back to see day 2. The pack's series prompts plan the whole arc: day 1, day 7, and the line you say at the end of every video so people know it is a series.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Hooks that stop the scroll",
+        body: "Seven prompt types built on the hooks actually working right now: POV setups, curiosity gaps, shock statements, the cut-off \"Did you know you could just…\" line, \"This is your sign to…\" (and the flipped warning version), question hooks, and relatable scenarios. Each prompt asks Grok for 10 hooks in your niche — you pick the best 3 and film them.",
+      },
+      {
+        heading: "Series formats that build followers",
+        body: "Five planners: a \"Day [N] of…\" series with a day 1 hook and a 7-day outline, a \"Welcome back to…\" opener that makes viewers feel like regulars, a soft-launch reveal that fills the comments with guesses, a glow-up with a real before and after, and an honest year-recap that shows the small wins next to the big ones.",
+      },
+      {
+        heading: "Captions that get comments",
+        body: "Five caption prompts: comment-bait captions that end on a question or a choice, callout-message captions signed \"-A\", short relatable captions people tag a friend under, tiny true-story captions, and call-to-action captions that give the reason before the ask. Under 30 words, written like a text to a friend.",
+      },
+      {
+        heading: "Video ideas you can film in 10 minutes",
+        body: "Five idea generators, all phone-only, no props, no second person: trend-jack ideas, before-and-after cuts, \"wearing vs styling\" comparisons, the \"while they're out partying\" format, and reaction or stitch ideas. Every idea comes with what to film and the one line to say or put on screen.",
+      },
+      {
+        heading: "Turn one video into a week of content",
+        body: "Three repurposing prompts: one video becomes 7 posts (hook clip, behind the scenes, comment reply, still, caption post, stitch prompt, part-2 teaser), 10 reply-to-comments video ideas that turn your comment section into a content calendar, and 5 short collab outreach messages that name the idea in the first message.",
+      },
+    ],
+  },
 ];
 
 export function productToMarkdown(product: Product): string {
